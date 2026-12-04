@@ -1,20 +1,20 @@
 {
   "test": {
-    "version": "3.0.6.13",
-    "tag": "v3.0.6.13-test",
-    "asset": "FastCup-Highlighter-3.0.6.13-TEST.zip.enc",
-    "sha256": "5e9a9f687d61694cc91e161f1a1d6c9a07f1d89586856799ed2427328184c5ec"
+    "version": "3.0.6.14",
+    "tag": "v3.0.6.14-test",
+    "asset": "FastCup-Highlighter-3.0.6.14-TEST.zip.enc",
+    "sha256": "63d0abbdb5f7eb9bbfefd5fdd651820fb703dabed9d80148bff94664f7859654"
   },
   "chrome": {
-    "version": "3.0.18",
-    "tag": "v3.0.18-chrome",
-    "asset": "FastCup-Highlighter-3.0.18-Chrome.zip.enc",
-    "sha256": "9793d0f269d447c76dbdc5b66ef0589c3079eb807db1af855542c34dbf8bc5c8"
+    "version": "3.0.19",
+    "tag": "v3.0.19-chrome",
+    "asset": "FastCup-Highlighter-3.0.19-Chrome.zip.enc",
+    "sha256": "0fb9c84d94c309121b1c210eb350ba849c48e615e605ceddfc0242c7d8f56d09"
   },
   "yandex": {
-    "version": "3.0.20",
-    "tag": "v3.0.20-yandex",
-    "asset": "FastCup-Highlighter-3.0.20-Yandex.zip.enc",
-    "sha256": "a0745e627649b0ae92739ece046219808927323a0d5209add3bc27c0612677a1"
+    "version": "3.0.21",
+    "tag": "v3.0.21-yandex",
+    "asset": "FastCup-Highlighter-3.0.21-Yandex.zip.enc",
+    "sha256": "caecd767855255ac618f040927765ba958b7f9b8a8d82e1cfd30c15be3b9a4cd"
   }
 }
