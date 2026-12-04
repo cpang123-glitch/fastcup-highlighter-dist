@@ -4,5 +4,17 @@
     "tag": "v3.0.6.12-test",
     "asset": "FastCup-Highlighter-3.0.6.12-TEST.zip.enc",
     "sha256": "ef6f56e79f3a81007cc7320b097954cfbb02ec39a9a0b53e274c51650f8e6049"
+  },
+  "chrome": {
+    "version": "3.0.17",
+    "tag": "v3.0.17-chrome",
+    "asset": "FastCup-Highlighter-3.0.17-Chrome.zip.enc",
+    "sha256": "5220c30256359a9731aae7514100e56ca243009775e4a0aab398743938fc3a22"
+  },
+  "yandex": {
+    "version": "3.0.19",
+    "tag": "v3.0.19-yandex",
+    "asset": "FastCup-Highlighter-3.0.19-Yandex.zip.enc",
+    "sha256": "db8f7cca19f3af182909854df39ada9c960ffcfbf3a2dab203aaa9e08d0213d8"
   }
 }
