@@ -1,8 +1,8 @@
 {
   "test": {
-    "version": "3.0.6.11",
-    "tag": "v3.0.6.11-test",
-    "asset": "FastCup-Highlighter-3.0.6.11-TEST.zip.enc",
-    "sha256": "484253d4870ffd7751918aa319abcb7a73b68aa8d9fa48fad55c0d9afda18e86"
+    "version": "3.0.6.12",
+    "tag": "v3.0.6.12-test",
+    "asset": "FastCup-Highlighter-3.0.6.12-TEST.zip.enc",
+    "sha256": "ef6f56e79f3a81007cc7320b097954cfbb02ec39a9a0b53e274c51650f8e6049"
   }
 }
